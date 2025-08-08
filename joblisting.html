@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <h1>Job Listings</h1>
+</header>
+
+<section class="filters">
+    <label>Category:
+        <select id="categoryFilter">
+            <option>All</option>
+            <option>IT</option>
+            <option>Marketing</option>
+            <option>Design</option>
+            
+        </select>
+    </label>
+
+    <label>Location:
+        <select id="locationFilter">
+            <option>All</option>
+            <option>Remote</option>
+            <option>Chennai</option>
+            <option>Bangalore</option>
+            <option>US</option>
+        </select>
+    </label>
+</section>
+
+<section id="jobListings" class="job-listings">
+    <div class="job-card" data-category="IT" data-location="Remote">
+        <h3>Frontend Developer</h3>
+        <p>Category: IT | Location: Remote</p>
+        <button class="save-btn">Save Job</button>
+    </div>
+     <div class="job-card" data-category="IT" data-location="US">
+        <h3>Backend Developer</h3>
+        <p>Category: IT | Location: US</p>
+        <button class="save-btn">Save Job</button>
+    </div>
+
+    <div class="job-card" data-category="Marketing" data-location="Chennai">
+        <h3>Marketing Manager</h3>
+        <p>Category: Marketing | Location: Chennai</p>
+        <button class="save-btn">Save Job</button>
+    </div>
+
+    <div class="job-card" data-category="Design" data-location="Bangalore">
+        <h3>UI/UX Designer</h3>
+        <p>Category: Design | Location: Bangalore</p>
+        <button class="save-btn">Save Job</button>
+    </div>
+</section>
+<script src="js/script.js"></script>
+</body>
+</html>
